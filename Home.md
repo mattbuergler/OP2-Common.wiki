@@ -1,4 +1,4 @@
-```
+```python
   code('#ifndef MAX_CONST_SIZE')`
   `code('#define MAX_CONST_SIZE 128')`
   `code('#endif')`
